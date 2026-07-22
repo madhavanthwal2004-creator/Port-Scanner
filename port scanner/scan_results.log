@@ -1,0 +1,15 @@
+2026-07-16 15:15:12 [INFO] [OPEN]    127.0.0.1:135 (RPC) - RTT: 3.5ms
+2026-07-16 15:15:12 [INFO] [OPEN]    127.0.0.1:445 (Microsoft-DS) - RTT: 1.8ms
+2026-07-16 15:21:23 [INFO] Application initialized. Ready to scan targets.
+2026-07-16 15:32:03 [INFO] Application initialized. Ready to scan targets.
+2026-07-16 15:34:01 [INFO] Scan Session Initiated. Target hosts: 1, Target ports: 4
+2026-07-16 15:34:02 [INFO] [OPEN]    scanme.nmap.org:80 (HTTP) - RTT: 281.8ms
+2026-07-16 15:34:02 [INFO] [OPEN]    scanme.nmap.org:22 (SSH) - RTT: 282.6ms
+2026-07-16 15:34:02 [INFO] [OPEN]    scanme.nmap.org:9929 (UNKNOWN) - RTT: 291.2ms
+2026-07-16 15:34:02 [INFO] [OPEN]    scanme.nmap.org:31337 (UNKNOWN) - RTT: 293.7ms
+2026-07-16 15:34:02 [INFO] Scan Session Completed. Scanned: 4 ports in 0.50s. Open found: 4
+2026-07-16 15:35:56 [INFO] Scan results exported to C:/Users/lenovo/OneDrive/Desktop/example.csv
+2026-07-16 15:37:32 [INFO] Application initialized. Ready to scan targets.
+2026-07-22 12:13:13 [INFO] [OPEN]    127.0.0.1:135 (RPC) - RTT: 3.3ms
+2026-07-22 12:13:13 [INFO] [OPEN]    127.0.0.1:445 (Microsoft-DS) - RTT: 1.4ms
+2026-07-22 12:15:11 [INFO] Application initialized. Ready to scan targets.
